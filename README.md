@@ -1,13 +1,14 @@
-# Stable3R
+<h1 align="center">Stable3R</h1>
 
-### Streaming 3D Reconstruction with Stable Geometric References
+<h3 align="center">Streaming 3D Reconstruction with Stable Geometric References</h3>
 
-**NeurIPS 2026**
+<p align="center"><strong>NeurIPS 2026</strong></p>
 
-Jincheng Xiong<sup>1,2,&#42;</sup>, Jiarong Han<sup>2,&#42;</sup>, Hang Zhang<sup>2</sup>, Mu Xu<sup>2</sup>, Ming Qian<sup>2,†</sup>  
-<sup>1</sup>Zhejiang University · <sup>2</sup>AMAP, Alibaba  
-<sup>&#42;</sup> **Equal contribution:** Jincheng Xiong and Jiarong Han.  
-<sup>†</sup> **Corresponding author:** Ming Qian.
+<p align="center">
+  Jincheng Xiong<sup>1,2,&#42;</sup>, Jiarong Han<sup>2,&#42;</sup>, Hang Zhang<sup>2</sup>, Mu Xu<sup>2</sup>, Ming Qian<sup>2,†</sup><br>
+  <sup>1</sup>Zhejiang University · <sup>2</sup>AMAP, Alibaba<br>
+  <sup>&#42;</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author
+</p>
 
 <p align="center">
   <a href="https://venite-xjc.github.io/Stable3R-page/"><img src="https://img.shields.io/badge/Project-Website-B9732F?style=flat&amp;logo=githubpages&amp;logoColor=white" alt="Project Website"></a>
