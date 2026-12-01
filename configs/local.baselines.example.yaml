@@ -1,0 +1,88 @@
+# External-baseline configuration. Set repository, checkpoint and dataset paths.
+# Install upstream dependencies and run each model in its own process.
+datasets:
+  7scenes: /path/to/7scenes
+  nrgbd: /path/to/neural_rgbd
+  tum-dynamics: /path/to/tum
+pose_datasets:
+  sintel: /path/to/sintel/training
+  tum: /path/to/tum
+  scannet: /path/to/scannetv2
+models:
+  stable3r:
+    weights: weights/Stable3R/pytorch_model.bin
+    backend: reference
+    lookahead_window: 100
+    require_cuda_rope: true
+    precision: bf16
+    device: cuda
+  streamvggt:
+    # framevggt reuses this checkout/checkpoint; its memory comes from --protocol.
+    repo_root: /path/to/StreamVGGT
+    weights: /path/to/StreamVGGT/ckpt/checkpoints.pth
+    point_source: point
+    precision: bf16
+    device: cuda
+  vggt:
+    repo_root: /path/to/vggt
+    weights: /path/to/vggt/model.pt
+    point_source: point
+    precision: bf16
+    device: cuda
+  cut3r:
+    repo_root: /path/to/CUT3R
+    weights: /path/to/cut3r_512_dpt_4_64.pth
+    # Upstream recurrent inference uses FP32.
+    precision: fp32
+    device: cuda
+    # Enable for a verified author checkpoint containing Python config objects.
+    trusted_legacy_checkpoint: false
+    reset_interval: 0
+    model_update_type: cut3r
+  ttt3r:
+    repo_root: /path/to/TTT3R
+    # Upstream TTT3R uses the released CUT3R checkpoint with its own update rule.
+    weights: /path/to/cut3r_512_dpt_4_64.pth
+    precision: fp32
+    device: cuda
+    trusted_legacy_checkpoint: false
+    reset_interval: 0
+    # Selects the TTT3R update rule.
+    model_update_type: ttt3r
+  longstream:
+    repo_root: /path/to/LongStream
+    weights: /path/to/LongStream/checkpoints/50_longstream.pt
+    config: /path/to/LongStream/configs/longstream_infer.yaml
+    precision: bf16
+    device: cuda
+    # Optional upstream inference settings:
+    # config_overrides:
+    #   inference: {mode: batch_refresh, keyframe_stride: 8, refresh: 4}
+  lingbotmap:
+    repo_root: /path/to/lingbot-map
+    # Main LingBot-Map checkpoint.
+    weights: /path/to/lingbot-map/weights/lingbot-map.pt
+    checkpoint_variant: main
+    precision: bf16
+    device: cuda
+    use_sdpa: false
+    num_scale_frames: 8
+    camera_num_iterations: 4
+    keyframe_interval: 1
+    # Default input resolution: 518x392.
+  infinitevggt:
+    repo_root: /path/to/InfiniteVGGT
+    weights: /path/to/InfiniteVGGT/checkpoints/checkpoints.pth
+    precision: bf16
+    device: cuda
+    point_source: depth
+    total_budget: 1200000
+    # total_budget controls token retention in the upstream API.
+  ovggt:
+    repo_root: /path/to/OVGGT
+    weights: /path/to/OVGGT/checkpoints/checkpoints.pth
+    precision: bf16
+    device: cuda
+    point_source: point
+    total_budget: 200000
+    camera_budget: 384

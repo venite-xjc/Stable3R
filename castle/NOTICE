@@ -1,0 +1,17 @@
+CASTLE dense correction attention implementation
+
+The CASTLE files in this distribution are project-local implementations copied
+from the Stable3R research code. The tracked kernels were present in that
+repository under its root distribution license, reproduced here as LICENSE.
+They did not contain a separate external CASTLE copyright or license notice.
+The additional streaming v2 kernels also had no separate license notice in
+the inspected source snapshot. No independent upstream license is asserted.
+
+The historical flash_attn.castle module names are runtime aliases used to load
+these local files. They do not mean that an external flash-attn or CASTLE
+package is bundled in this directory. PyTorch and Triton are dependencies and
+retain their own distribution terms.
+
+Source provenance: the tracked files entered the parent repository in commit
+0e9a1da (2026-04-30); the author recorded in that commit is 熊锦程.
+The inference v2 files are retained from the research working-tree snapshot.

@@ -1,0 +1,26 @@
+id: pose
+paper_table: 3
+sampling:
+  strategy: legacy_preprocessed_sequences
+  stride: {sintel: 1, tum: 1, scannet: 1}
+  max_frames: 250
+  expected_source_frames:
+    sintel: [20, 33, 40, 50]
+    tum: [90]
+    scannet: [90]
+  source_layout:
+    sintel: final+camdata_left
+    tum: rgb_90+groundtruth_90.txt
+    scannet: color_90+pose_90.txt
+preprocess:
+  stable3r: {style: pi3_family, width: 512, spatial_round: 14}
+  streamvggt: {style: mv_recon, width: 518, height: 392}
+  framevggt: {style: mv_recon, width: 518, height: 392}
+  vggt: {style: mv_recon, width: 518, height: 392}
+memory:
+  mode: full
+evaluation:
+  ate: {alignment: sim3, relation: translation_part, statistic: rmse}
+  rpe: {alignment: sim3, delta: 1, delta_unit: frames, all_pairs: true, relative_delta_tolerance: 0.01}
+  timestamp_rule: legacy_equal_length_replacement
+  aggregation: scene_macro_average

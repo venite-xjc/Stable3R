@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stable3r"
+version = "0.1.0"
+description = "Streaming 3D Reconstruction with Stable Geometric References"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {file = "LICENSE"}
+dependencies = [
+  "torch>=2.6,<2.7", "torchvision>=0.21,<0.22", "numpy>=1.26,<2",
+  "scipy>=1.11", "Pillow>=10", "opencv-python>=4.8",
+  "safetensors>=0.4", "huggingface-hub>=0.34",
+  "PyYAML>=6", "open3d==0.19.0",
+]
+
+[project.optional-dependencies]
+pose = ["evo>=1.30"]
+triton = ["triton>=3.2,<3.3; platform_system == 'Linux'"]
+
+[project.scripts]
+stable3r = "stable3r.cli:main"
+
+[project.urls]
+Homepage = "https://venite-xjc.github.io/Stable3R-page/"
+Weights = "https://huggingface.co/venite/Stable3R"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stable3r*", "pi3*", "castle*"]
+
+[tool.setuptools.package-data]
+"pi3" = ["LICENSE"]
+"castle" = ["LICENSE", "NOTICE"]
+"pi3.models.dinov2" = ["LICENSE"]
+"pi3.models.curope" = ["*.cpp", "*.cu", "LICENSE", "NOTICE", "*.txt", "MAE-LICENSE"]
+"stable3r.evaluation.legacy" = ["LICENSE*.txt", "PROVENANCE.md"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.data-files]
+"share/stable3r/configs" = ["configs/local.example.yaml", "configs/local.baselines.example.yaml"]
+"share/stable3r/configs/protocols" = ["configs/protocols/*.yaml"]
+"share/stable3r/configs/protocols/paper" = ["configs/protocols/paper/*.yaml"]

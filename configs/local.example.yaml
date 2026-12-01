@@ -1,0 +1,19 @@
+# Set dataset and model paths for your environment.
+datasets:
+  7scenes: /path/to/7scenes
+  nrgbd: /path/to/neural_rgbd
+  tum-dynamics: /path/to/tum
+pose_datasets:
+  sintel: /path/to/sintel/training
+  tum: /path/to/tum
+  scannet: /path/to/scannetv2
+models:
+  stable3r:
+    weights: weights/Stable3R/pytorch_model.bin
+    backend: reference
+    lookahead_window: 100
+    require_cuda_rope: true
+  streamvggt:
+    repo_root: /path/to/StreamVGGT
+    weights: /path/to/StreamVGGT/ckpt/checkpoints.pth
+    point_source: point

@@ -1,0 +1,13 @@
+id: sparse
+paper_table: 1
+sampling:
+  strategy: legacy_stride
+  stride: {7scenes: 200, nrgbd: 500, tum-dynamics: 18}
+  max_frames: 5
+memory:
+  mode: full
+evaluation:
+  crop_size: 224
+  icp_threshold: 0.1
+  downsample: false
+  aggregation: scene_macro_average

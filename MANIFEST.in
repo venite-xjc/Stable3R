@@ -1,0 +1,11 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md SECURITY.md
+include assets/reconstruction-comparison.webp
+recursive-include configs *.yaml
+prune tests
+prune _internal
+prune benchmarks
+prune outputs
+prune weights
+prune build
+prune dist
+global-exclude __pycache__ *.py[cod] *.so .DS_Store ._* __MACOSX

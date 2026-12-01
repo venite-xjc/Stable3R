@@ -1,0 +1,16 @@
+id: mid
+paper_table: 1
+sampling:
+  strategy: legacy_stride
+  stride: {7scenes: 40, nrgbd: 100, tum-dynamics: 3}
+  max_frames: 25
+memory: {mode: full}
+evaluation:
+  crop_size: 224
+  alignment: sim3_icp
+  icp_threshold: 0.1
+  downsample: false
+  aggregation: scene_macro_average
+model_dataset_overrides:
+  streamvggt:
+    tum-dynamics: {max_frames: 0}

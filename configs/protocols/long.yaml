@@ -1,0 +1,21 @@
+id: long
+paper_table: 2
+sampling:
+  strategy: legacy_stride
+  stride: {7scenes: 2, nrgbd: 2}
+  max_frames: 300
+memory:
+  mode: frame_retention
+  mid_mem: 16
+  sparse_mem: 4
+  recent_mem: 0
+  anchor_gap: 50
+  tau_phi: 0.0
+  tau_nu: 0.0
+  anchor_policy: incremental
+  mid_policy: global_rebuild
+evaluation:
+  crop_size: 224
+  icp_threshold: 0.1
+  downsample: false
+  aggregation: scene_macro_average
