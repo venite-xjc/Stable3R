@@ -25,6 +25,8 @@ stable3r = "stable3r.cli:main"
 
 [project.urls]
 Homepage = "https://venite-xjc.github.io/Stable3R-page/"
+Repository = "https://github.com/venite-xjc/Stable3R"
+Paper = "https://www.alphaxiv.org/abs/2612.stable3r"
 Weights = "https://huggingface.co/venite/Stable3R"
 
 [tool.setuptools.packages.find]
