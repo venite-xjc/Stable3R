@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://venite-xjc.github.io/Stable3R-page/"><img src="https://img.shields.io/badge/Project-Website-B9732F?style=flat&amp;logo=githubpages&amp;logoColor=white" alt="Project Website"></a>
   <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154907"><img src="https://img.shields.io/badge/NeurIPS-2026-5B6F9A?style=flat" alt="NeurIPS 2026"></a>
+  <a href="https://www.alphaxiv.org/abs/2612.stable3r"><img src="https://img.shields.io/badge/alphaXiv-Paper-5B4BC4?style=flat" alt="Stable3R paper on alphaXiv"></a>
   <a href="https://huggingface.co/venite/Stable3R"><img src="https://img.shields.io/badge/Weights-Hugging%20Face-D69A30?style=flat&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Weights"></a>
   <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-8A8A8A?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="arXiv (coming soon)">
 </p>
