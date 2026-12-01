@@ -5,7 +5,7 @@
 <p align="center"><strong>NeurIPS 2026</strong></p>
 
 <p align="center">
-  Jincheng Xiong<sup>1,2,&#42;</sup>, Jiarong Han<sup>2,&#42;</sup>, Hang Zhang<sup>2</sup>, Mu Xu<sup>2</sup>, Ming Qian<sup>2,†</sup><br>
+  <a href="https://venite-xjc.github.io/">Jincheng Xiong</a><sup>1,2,&#42;</sup>, <a href="https://runnerhdh.github.io/">Jiarong Han</a><sup>2,&#42;</sup>, <a href="https://scholar.google.com/citations?user=ecj7OQwAAAAJ&amp;hl=zh-CN&amp;oi=ao">Hang Zhang</a><sup>2</sup>, <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=JGi4S0EAAAAJ">Mu Xu</a><sup>2</sup>, <a href="https://qianmingduowan.github.io/">Ming Qian</a><sup>2,†</sup><br>
   <sup>1</sup>Zhejiang University · <sup>2</sup>AMAP, Alibaba<br>
   <sup>&#42;</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author
 </p>
