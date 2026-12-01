@@ -233,12 +233,13 @@ configs/          # dataset paths and evaluation protocols
 ## Citation
 
 ```bibtex
-@inproceedings{xiong2026stable3r,
-  title     = {Stable3R: Streaming 3D Reconstruction with Stable Geometric References},
-  author    = {Xiong, Jincheng and Han, Jiarong and Zhang, Hang and Xu, Mu and Qian, Ming},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026},
-  url       = {https://arxiv.org/abs/2611.41722}
+@inproceedings{
+xiong2026stabler,
+title={Stable3R: Streaming 3D Reconstruction with Stable Geometric References},
+author={Jincheng Xiong and Jiarong Han and Hang Zhang and Mu Xu and Ming Qian},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=A2C5edhRjI}
 }
 ```
 
