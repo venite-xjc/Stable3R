@@ -16,7 +16,7 @@
   <a href="https://www.alphaxiv.org/abs/2612.stable3r"><img src="https://img.shields.io/badge/alphaXiv-Paper-5B4BC4?style=flat" alt="Stable3R paper on alphaXiv"></a>
   <a href="https://openreview.net/forum?id=A2C5edhRjI#discussion"><img src="https://img.shields.io/badge/OpenReview-Discussion-8C1B13?style=flat" alt="Stable3R discussion on OpenReview"></a>
   <a href="https://huggingface.co/venite/Stable3R"><img src="https://img.shields.io/badge/Weights-Hugging%20Face-D69A30?style=flat&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Weights"></a>
-  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-8A8A8A?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="arXiv (coming soon)">
+  <a href="https://arxiv.org/abs/2611.41722"><img src="https://img.shields.io/badge/arXiv-2611.41722-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="Stable3R paper on arXiv"></a>
 </p>
 
 ![Qualitative comparison of Stable3R with CUT3R, TTT3R, StreamVGGT, and LongStream](assets/reconstruction-comparison.webp)
@@ -237,7 +237,8 @@ configs/          # dataset paths and evaluation protocols
   title     = {Stable3R: Streaming 3D Reconstruction with Stable Geometric References},
   author    = {Xiong, Jincheng and Han, Jiarong and Zhang, Hang and Xu, Mu and Qian, Ming},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.41722}
 }
 ```
 
