@@ -23,12 +23,7 @@
 
 *Sparse and mid-length 3D reconstruction comparisons.*
 
-Stable3R reconstructs RGB sequences causally, predicting 3D point maps and
-camera poses with lookahead-updated memory and stable geometric references.
-It combines lookahead attention with prefix-relative pose supervision to refine
-historical memory and produce stable streaming reconstructions. This repository
-provides pretrained weights, image-folder inference, point-cloud export, and
-reconstruction and camera-pose evaluation.
+Stable3R is a streaming framework based on causal attention that incorporates lookahead attention to enable optimization of historical caches. It also adopts Pi3’s permutation-equivariant architecture and prefix-relative pose supervision to mitigate first-frame dependency, substantially improving streaming reconstruction quality. In this repository, we provide inference code, the Triton operator for lookahead attention, and an evaluation framework.
 
 ## Installation
 
