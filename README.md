@@ -21,7 +21,6 @@
 
 ![Qualitative comparison of Stable3R with CUT3R, TTT3R, StreamVGGT, and LongStream](assets/reconstruction-comparison.webp)
 
-*Sparse and mid-length 3D reconstruction comparisons.*
 
 Stable3R is a streaming framework based on causal attention that incorporates lookahead attention to enable optimization of historical caches. It also adopts Pi3’s permutation-equivariant architecture and prefix-relative pose supervision to mitigate first-frame dependency, substantially improving streaming reconstruction quality. In this repository, we provide inference code, the Triton operator for lookahead attention, and an evaluation framework.
 
